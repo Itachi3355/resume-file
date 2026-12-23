@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<?mso-application progid="Word.Document"?>
+<w:wordDocument xmlns:w="http://schemas.microsoft.com/office/word/2003/wordml" xml:space="preserve">
+<w:body>
+<w:p><w:pPr><w:jc w:val="center"/></w:pPr><w:r><w:rPr><w:b/><w:sz w:val="36"/><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/></w:rPr><w:t>Murali Sai Srinivas Madhyahnapu</w:t></w:r></w:p>
+<w:p><w:pPr><w:jc w:val="center"/></w:pPr><w:r><w:rPr><w:sz w:val="20"/><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/></w:rPr><w:t>Dallas, TX  |  940.843.7989  |  muralisaisrinivasmadhyahnapu@gmail.com</w:t></w:r></w:p>
+<w:p><w:pPr><w:jc w:val="center"/></w:pPr><w:r><w:rPr><w:sz w:val="20"/><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/></w:rPr><w:t>linkedin.com/in/murali-sai-srinivas  |  github.com/Itachi3355</w:t></w:r></w:p>
+
+<w:p><w:pPr><w:pBdr><w:bottom w:val="single" w:sz="6" w:space="1" w:color="000000"/></w:pBdr></w:pPr><w:r><w:rPr><w:b/><w:sz w:val="24"/><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/></w:rPr><w:t>SUMMARY</w:t></w:r></w:p>
+<w:p><w:r><w:rPr><w:sz w:val="21"/><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/></w:rPr><w:t>Software engineer with a little over five years on banking, insurance, and credit-union systems. Most of the work is Java and Spring Boot: REST APIs, microservices, and the AWS pieces around them. At TCS that meant high-volume transaction services. At RBFCU it means the backend for an analyst tool that drafts fraud summaries and risk notes, running in Docker on EKS. M.S. in Advanced Data Analytics, University of North Texas. AWS Certified Machine Learning Engineer.</w:t></w:r></w:p>
+
+<w:p><w:pPr><w:pBdr><w:bottom w:val="single" w:sz="6" w:space="1" w:color="000000"/></w:pBdr></w:pPr><w:r><w:rPr><w:b/><w:sz w:val="24"/><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/></w:rPr><w:t>SKILLS</w:t></w:r></w:p>
+<w:p><w:r><w:rPr><w:b/><w:sz w:val="21"/><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/></w:rPr><w:t>Java: </w:t></w:r><w:r><w:rPr><w:sz w:val="21"/><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/></w:rPr><w:t>Java, Spring Boot, Spring Security, Hibernate, JPA, REST APIs, microservices</w:t></w:r></w:p>
+<w:p><w:r><w:rPr><w:b/><w:sz w:val="21"/><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/></w:rPr><w:t>Also used: </w:t></w:r><w:r><w:rPr><w:sz w:val="21"/><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/></w:rPr><w:t>Python, FastAPI, SQL</w:t></w:r></w:p>
+<w:p><w:r><w:rPr><w:b/><w:sz w:val="21"/><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/></w:rPr><w:t>AWS: </w:t></w:r><w:r><w:rPr><w:sz w:val="21"/><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/></w:rPr><w:t>Lambda, API Gateway, EKS, EC2, S3, RDS, DynamoDB, CloudWatch, CloudFormation, IAM, OpenSearch</w:t></w:r></w:p>
+<w:p><w:r><w:rPr><w:b/><w:sz w:val="21"/><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/></w:rPr><w:t>Delivery: </w:t></w:r><w:r><w:rPr><w:sz w:val="21"/><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/></w:rPr><w:t>Docker, Kubernetes, Jenkins, GitHub Actions, Maven, Gradle, Git</w:t></w:r></w:p>
+<w:p><w:r><w:rPr><w:b/><w:sz w:val="21"/><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/></w:rPr><w:t>Data: </w:t></w:r><w:r><w:rPr><w:sz w:val="21"/><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/></w:rPr><w:t>PostgreSQL, MySQL, Oracle, MongoDB, DynamoDB</w:t></w:r></w:p>
+<w:p><w:r><w:rPr><w:b/><w:sz w:val="21"/><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/></w:rPr><w:t>Security: </w:t></w:r><w:r><w:rPr><w:sz w:val="21"/><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/></w:rPr><w:t>OAuth 2.0, JWT, RBAC</w:t></w:r></w:p>
+
+<w:p><w:pPr><w:pBdr><w:bottom w:val="single" w:sz="6" w:space="1" w:color="000000"/></w:pBdr></w:pPr><w:r><w:rPr><w:b/><w:sz w:val="24"/><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/></w:rPr><w:t>PROFESSIONAL EXPERIENCE</w:t></w:r></w:p>
+
+<w:p><w:r><w:rPr><w:b/><w:sz w:val="22"/><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/></w:rPr><w:t>AI Software Engineer</w:t></w:r><w:r><w:rPr><w:sz w:val="21"/><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/></w:rPr><w:t>                                                                 August 2025 – Present</w:t></w:r></w:p>
+<w:p><w:r><w:rPr><w:i/><w:sz w:val="21"/><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/></w:rPr><w:t>Randolph-Brooks Federal Credit Union  |  Dallas, TX</w:t></w:r></w:p>
+<w:p><w:pPr><w:listPr><w:ilvl w:val="0"/><w:ilfo w:val="1"/></w:listPr></w:pPr><w:r><w:rPr><w:sz w:val="21"/><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/></w:rPr><w:t>Built the API layer for an internal tool analysts use on fraud cases and risk write-ups. The credit union has about 500,000 members, so the service has to pull the right case data instead of making someone read the whole file.</w:t></w:r></w:p>
+<w:p><w:r><w:rPr><w:sz w:val="21"/><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/></w:rPr><w:t>• Retrieval grabs the case context, then a model from OpenAI or Anthropic drafts the note. A person still checks it before anyone treats it as final.</w:t></w:r></w:p>
+<w:p><w:r><w:rPr><w:sz w:val="21"/><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/></w:rPr><w:t>• Calls into existing credit-union systems go through Spring Boot. Calls out to the models go through FastAPI. Both sit behind the same API Gateway and the same tokens.</w:t></w:r></w:p>
+<w:p><w:r><w:rPr><w:sz w:val="21"/><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/></w:rPr><w:t>• Services run in Docker on EKS. GitHub Actions does the build and the deploy. Timeouts, and retrievals that miss the document that mattered, show up in CloudWatch.</w:t></w:r></w:p>
+<w:p><w:r><w:rPr><w:sz w:val="21"/><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/></w:rPr><w:t>• OAuth 2.0 and JWT on the APIs, with roles so people only open what they should. The first SOC 2 look at this work came back with no critical findings.</w:t></w:r></w:p>
+<w:p><w:r><w:rPr><w:sz w:val="21"/><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/></w:rPr><w:t>• Analysts had something they could use in about eight weeks. First-pass triage time dropped about 40%, and about 30% of Tier-1 tickets stopped needing a person.</w:t></w:r></w:p>
+
+<w:p><w:r><w:rPr><w:b/><w:sz w:val="22"/><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/></w:rPr><w:t>Senior Software Engineer</w:t></w:r><w:r><w:rPr><w:sz w:val="21"/><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/></w:rPr><w:t>                                          March 2021 – October 2023</w:t></w:r></w:p>
+<w:p><w:r><w:rPr><w:i/><w:sz w:val="21"/><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/></w:rPr><w:t>Tata Consultancy Services  |  Hyderabad, India</w:t></w:r></w:p>
+<w:p><w:r><w:rPr><w:sz w:val="21"/><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/></w:rPr><w:t>• Built and looked after Java / Spring Boot microservices for banking and insurance clients. On the busy path, about 10 million transactions a day, with p99 latency under 100ms.</w:t></w:r></w:p>
+<w:p><w:r><w:rPr><w:sz w:val="21"/><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/></w:rPr><w:t>• The APIs had to read more than one system of record. Hibernate and JPA for the relational data, and a Python job beside them when a feed needed cleaning before it would load.</w:t></w:r></w:p>
+<w:p><w:r><w:rPr><w:sz w:val="21"/><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/></w:rPr><w:t>• JUnit on those services stayed above 85% coverage. The point was seeing a break before release day, not hitting a number.</w:t></w:r></w:p>
+<w:p><w:r><w:rPr><w:sz w:val="21"/><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/></w:rPr><w:t>• Releases were a biweekly manual push at the start. Jenkins and GitHub Actions took that to a daily deploy, with fewer steps people could skip.</w:t></w:r></w:p>
+<w:p><w:r><w:rPr><w:sz w:val="21"/><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/></w:rPr><w:t>• Production support was part of the account. The usual issues were a query that slowed down after month-end, or a timeout that only showed up late in the day.</w:t></w:r></w:p>
+<w:p><w:r><w:rPr><w:sz w:val="21"/><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/></w:rPr><w:t>• Reviewed other developers' pull requests and sat with newer people the first time they took a service to production.</w:t></w:r></w:p>
+
+<w:p><w:r><w:rPr><w:b/><w:sz w:val="22"/><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/></w:rPr><w:t>Software Engineer</w:t></w:r><w:r><w:rPr><w:sz w:val="21"/><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/></w:rPr><w:t>                                                              January 2020 – March 2021</w:t></w:r></w:p>
+<w:p><w:r><w:rPr><w:i/><w:sz w:val="21"/><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/></w:rPr><w:t>Globestar Systems  |  Hyderabad, India</w:t></w:r></w:p>
+<w:p><w:r><w:rPr><w:sz w:val="21"/><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/></w:rPr><w:t>• Built REST APIs in Python and Node and ran them as Docker services. A deploy that took about four hours came down to roughly 25 minutes, and production incidents dropped about 30%.</w:t></w:r></w:p>
+
+<w:p><w:pPr><w:pBdr><w:bottom w:val="single" w:sz="6" w:space="1" w:color="000000"/></w:pBdr></w:pPr><w:r><w:rPr><w:b/><w:sz w:val="24"/><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/></w:rPr><w:t>EDUCATION</w:t></w:r></w:p>
+<w:p><w:r><w:rPr><w:b/><w:sz w:val="21"/><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/></w:rPr><w:t>M.S., Advanced Data Analytics</w:t></w:r><w:r><w:rPr><w:sz w:val="21"/><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/></w:rPr><w:t>  |  University of North Texas, Denton, TX</w:t></w:r></w:p>
+<w:p><w:r><w:rPr><w:sz w:val="21"/><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/></w:rPr><w:t>GPA 3.8. Graduated May 2025, after TCS and before RBFCU.</w:t></w:r></w:p>
+<w:p><w:r><w:rPr><w:b/><w:sz w:val="21"/><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/></w:rPr><w:t>B.Tech, Electrical and Electronics Engineering</w:t></w:r><w:r><w:rPr><w:sz w:val="21"/><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/></w:rPr><w:t>  |  SRKR Engineering College, India</w:t></w:r></w:p>
+<w:p><w:r><w:rPr><w:sz w:val="21"/><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/></w:rPr><w:t>GPA 7.59/10. September 2020.</w:t></w:r></w:p>
+
+<w:p><w:pPr><w:pBdr><w:bottom w:val="single" w:sz="6" w:space="1" w:color="000000"/></w:pBdr></w:pPr><w:r><w:rPr><w:b/><w:sz w:val="24"/><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/></w:rPr><w:t>CERTIFICATIONS</w:t></w:r></w:p>
+<w:p><w:r><w:rPr><w:sz w:val="21"/><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/></w:rPr><w:t>AWS Certified Machine Learning Engineer – Associate</w:t></w:r></w:p>
+<w:p><w:r><w:rPr><w:sz w:val="21"/><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/></w:rPr><w:t>Oracle Cloud Infrastructure 2024 Generative AI Professional</w:t></w:r></w:p>
+<w:p><w:r><w:rPr><w:sz w:val="21"/><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/></w:rPr><w:t>Oracle Cloud Data Science Professional</w:t></w:r></w:p>
+<w:sectPr/>
+</w:body>
+</w:wordDocument>
